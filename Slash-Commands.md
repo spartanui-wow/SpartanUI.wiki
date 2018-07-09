@@ -14,6 +14,9 @@ Outputs the version of SpartanUI to the chat.
 
 New as of BFA Beta build 15
 
+**/sui help**
+Same as /suihelp
+
 **/sui resetdb**
 This will reset the SpartanUI Database.
 
