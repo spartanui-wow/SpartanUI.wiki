@@ -5,3 +5,7 @@
 
 ## Usage
 1. [Slash Commands](https://github.com/Wutname1/SpartanUI/wiki/Slash-Commands)
+
+
+## Troubleshooting
+1. First steps
