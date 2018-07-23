@@ -9,3 +9,7 @@
 
 ## Troubleshooting
 1. First steps
+
+
+## FAQ
+1. [Nameplates](https://github.com/Wutname1/SpartanUI/wiki/FAQ:-Nameplates)
