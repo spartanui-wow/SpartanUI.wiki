@@ -7,13 +7,6 @@ Displays the Help page from the options screen and contains useful troubleshooti
 **/sui version**
 Outputs the version of SpartanUI to the chat.
 
-
-
-
-***
-
-New as of BFA Beta build 15
-
 **/sui help**
 Same as /suihelp
 
