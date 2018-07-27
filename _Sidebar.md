@@ -13,3 +13,4 @@
 
 ## FAQ
 1. [Nameplates](https://github.com/Wutname1/SpartanUI/wiki/FAQ:-Nameplates)
+1. [SpartanUI Animated](https://github.com/Wutname1/SpartanUI/wiki/FAQ:-SpartanUI-Animated)
