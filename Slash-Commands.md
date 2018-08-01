@@ -10,6 +10,9 @@ Outputs the version of SpartanUI to the chat.
 **/sui help**
 Same as /suihelp
 
+**/sui setup**
+Rerun's the SpartanUI Setup Wizard (Coming Soon, in 5.0)
+
 **/sui resetdb**
 This will reset the SpartanUI Database.
 
