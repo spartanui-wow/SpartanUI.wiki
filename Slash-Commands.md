@@ -18,3 +18,10 @@ This will reset the SpartanUI Database.
 
 **/sui resetfulldb**
 This will reset the full SpartanUI & Bartender4 Database.
+
+
+
+### New as of SpartanUI 5.0
+
+**/sui setup**
+This will re-display the first time setup wizard.
