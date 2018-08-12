@@ -5,6 +5,7 @@
 
 ## Usage
 1. [Slash Commands](https://github.com/Wutname1/SpartanUI/wiki/Slash-Commands)
+2. [Auto turn in](https://github.com/Wutname1/SpartanUI/wiki/About---Auto-turn-in)
 
 
 ## Troubleshooting
