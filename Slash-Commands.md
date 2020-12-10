@@ -1,14 +1,11 @@
 **/sui or /spartanui**
 Opens the main options screen.
 
-**/suihelp**
+**/suihelp or /sui help**
 Displays the Help page from the options screen and contains useful troubleshooting actions should something go wrong.
 
 **/sui version**
 Outputs the version of SpartanUI to the chat.
-
-**/sui help**
-Same as /suihelp
 
 **/sui setup**
 Rerun's the SpartanUI Setup Wizard (Coming Soon, in 5.0)
@@ -24,9 +21,6 @@ Starts and stops the spin cam.
 
 **/sui logging**
 Toggles combat logging for uploading to sites like warcraftlogs.com
-
-
-### New as of SpartanUI 5.0
 
 **/sui setup**
 This will re-display the first time setup wizard.
