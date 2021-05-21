@@ -24,3 +24,9 @@ Toggles combat logging for uploading to sites like warcraftlogs.com
 
 **/sui setup**
 This will re-display the first time setup wizard.
+
+**/sui errors**
+Display SUI Error handler
+
+**/sui errors reset**
+Clears all errors out of the SUI Error handler
